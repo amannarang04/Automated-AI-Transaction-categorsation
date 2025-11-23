@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+echo Starting Backend...
+echo Starting Backend (System Python)...
+python -m uvicorn backend.app:app --reload --host 0.0.0.0
+pause

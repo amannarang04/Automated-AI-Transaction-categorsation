@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sentence-transformers
+xgboost
+scikit-learn
+pandas
+joblib
+numpy
+python-multipart
